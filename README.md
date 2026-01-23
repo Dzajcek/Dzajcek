@@ -1,4 +1,4 @@
-# Hi there, I'm Peter! 
+# Hi there
 
 I am a 16-year-old programmer from Poland, currently focusing on mastering **Python**. I believe in learning by doing, so I've challenged myself to build and ship a project to GitHub every single day.
 
